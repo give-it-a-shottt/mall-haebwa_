@@ -21,7 +21,7 @@
 https://accio.life/
 
 ## 서비스 소개
-
+**영상 재생**
 ### 자연어 기반 검색
 ![제목 없는 비디오 - Clipchamp로 제작](https://github.com/user-attachments/assets/74cd5d2f-843e-4fa8-b70d-4bdcd2bc1427)
 
